@@ -1,4 +1,4 @@
-# E-Commerce Funnel Conversion Analytics
+# Marketing Conversion Overview
 
 **SQL · BigQuery · Google Analytics 4 · Tableau Public**
 
@@ -8,7 +8,7 @@ An interactive conversion dashboard built on Google Analytics 4 data of the Goog
 
 > Training project (public dataset).
 
-[![E-Commerce Funnel Conversion Analytics](images/dashboard.png)](images/dashboard.png)
+[![Marketing Conversion Overview](images/dashboard.png)](images/dashboard.png)
 
 ---
 
@@ -79,15 +79,15 @@ Final query: [`sql/ecommerce_funnel.sql`](sql/ecommerce_funnel.sql)
 - **Low overall conversion.** CR to purchase is **1.34%**, so **98.6%** of sessions end without a purchase.
 - **The biggest drop-off is at the top of the funnel.** Only **21.21%** of sessions reach a product view, and **4.20%** add a product to the cart.
 - **Checkout is not the problem.** There is no drop between Begin Checkout and Add Shipping Info (**3.06%** at both steps).
-- **Mobile leads.** Mobile traffic has the highest conversion among devices: **1.38%**.
+- **Mobile converts best, Desktop brings the most volume.** Mobile has the highest conversion among devices (**1.38%** vs. **1.31%** for Desktop and **1.28%** for Tablet), but Desktop has more sessions and more orders.
 - **Seasonality.** Traffic and conversion peaked in the first half of December (pre-holiday sales) and fell after December 19. Average daily conversion is **1.27%**.
 - **Best hours.** Conversion reaches up to **2.13%** on weekday evenings (**21:00–23:00**) and on Saturday night and morning hours.
-- **Landing pages.** The Homepage brings mass traffic with conversion slightly above average (**1.51%**). The Basket page has small traffic but the highest conversion, around **6%**.
+- **Landing pages.** The Homepage brings mass traffic with conversion slightly above average (**1.70%**). The Basket page has small traffic but the highest conversion, around **6%**.
 
 ### Recommendations
 
 1. **Work on the start of the funnel first.** Improving the step from the first session to a product view will give more extra orders than optimizing payment, which already works without losses.
-2. **Focus on mobile.** Mobile has the biggest traffic share and the highest conversion, so the mobile interface is the most profitable place to invest.
+2. **Grow mobile.** Mobile has the highest conversion but less traffic and fewer orders than Desktop, so improving the mobile interface and attracting more mobile traffic is a high-return move, while Desktop remains the volume base.
 3. **Increase ad bids in the evening.** Weekday hours 21:00–23:00 have the highest conversion.
 4. **Use the Homepage and Basket differently.** Homepage for scale, Basket for recovering users who are already close to purchase.
 
