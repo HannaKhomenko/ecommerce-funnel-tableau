@@ -1,4 +1,4 @@
-# Marketing Conversion Overview
+# E-Commerce Funnel Conversion Analytics
 
 **SQL · BigQuery · Google Analytics 4 · Tableau Public**
 
@@ -8,7 +8,7 @@ An interactive conversion dashboard built on Google Analytics 4 data of the Goog
 
 > Training project (public dataset).
 
-[![Marketing Conversion Overview](images/dashboard.png)](images/dashboard.png)
+[![E-Commerce Funnel Conversion Analytics](images/dashboard.png)](images/dashboard.png)
 
 ---
 
